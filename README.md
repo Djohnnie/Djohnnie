@@ -65,8 +65,8 @@ Johnny Hooyberghs is a consultant for [Involved](https://www.involved-it.be/) si
 ### 2027
 
 * [February - Swetugg Stockholm - What is new in .NET and C#](https://github.com/Djohnnie/DotNet11-Swetugg-Stockholm-2027)
-* [January - NDC London - Qubits Are Vectors Too: The Math Behind Quantum Computing](https://github.com/Djohnnie/QubitsAreVectorsToo-NDC-London-2027)
 * [January - NDC London - Qubits, Code & Competition: A Hands-On Microsoft Q# Workshop](...)
+* [January - NDC London - Qubits Are Vectors Too: The Math Behind Quantum Computing](https://github.com/Djohnnie/QubitsAreVectorsToo-NDC-London-2027)
 * [January - BitBash - What is new in .NET and C#](https://github.com/Djohnnie/DotNet11-BitBash-2027)
 
 ### 2026
