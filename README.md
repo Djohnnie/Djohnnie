@@ -37,6 +37,7 @@ Johnny Hooyberghs is a consultant for [Involved](https://www.involved-it.be/) si
 * [PhotoCarousel](https://github.com/Djohnnie/Photo-Carousel) - An application platform to show my personal pictures on a Samsung The Frame.
 * [LetsEncryptDashboard](https://github.com/Djohnnie/LetsEncryptDashboard) - An application to request and renew LetsEncrypt certificates.
 * [Djohnnie.SolarEdge.ModBus.TCP](https://github.com/Djohnnie/Djohnnie.SolarEdge.ModBus.TCP) - A NuGet package to communicate with SolarEdge Inverters using Modbus over TCP.
+* [Djohnnie.AnkerSolix.ModBus.TCP](https://github.com/Djohnnie/Djohnnie.AnkerSolix.ModBus.TCP) - A NuGet package to communicate with Anker SOLIX plug-in home battery using Modbus over TCP.
 
 ## Personal Learning
 
